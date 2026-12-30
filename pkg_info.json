@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Hsapiens.UCSC.hg19_1.4.3.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Hsapiens.UCSC.hg19",
+  "source_ver": "src/contrib/BSgenome.Hsapiens.UCSC.hg19_1.4.3.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Hsapiens.UCSC.hg19_1.4.3.tar.gz",
+  "version": "1.4.3"
+}
